@@ -16,3 +16,4 @@ wandb/
 
 render_orig.py
 
+*.log

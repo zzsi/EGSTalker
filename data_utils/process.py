@@ -393,9 +393,9 @@ if __name__ == '__main__':
     torso_imgs_dir = os.path.join(base_dir, 'torso_imgs')
 
     os.makedirs(ori_imgs_dir, exist_ok=True)
-    #os.makedirs(parsing_dir, exist_ok=True)
-    #os.makedirs(gt_imgs_dir, exist_ok=True)
-    #os.makedirs(torso_imgs_dir, exist_ok=True)
+    os.makedirs(parsing_dir, exist_ok=True)
+    os.makedirs(gt_imgs_dir, exist_ok=True)
+    os.makedirs(torso_imgs_dir, exist_ok=True)
 
 
     # extract audio
